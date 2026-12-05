@@ -2,7 +2,7 @@
 
 [![make.fun](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
 [![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/vnazt/starward-survey/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
-[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/vnazt/starward-survey/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
 
 An entry for [make.fun's best space exploration game bounty](https://make.fun/bounty/best-space-exploration-game-20261204-1200).
 
